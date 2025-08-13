@@ -1,0 +1,82 @@
+{
+  "3Machado Dairy Biogas": [
+    {
+      "pdf_path": "New Invoices/3MD - MMig - IN# 6017.pdf",
+      "correct_data": {
+        "invoice_number": "6017",
+        "date": "4/24/25",
+        "amount": "$6,570.00",
+        "vendor": "M-Mig Construction, Inc"
+      },
+      "notes": "Please verify and correct the data above"
+    }
+  ],
+  "Couco Creek Dairy Biogas": [
+    {
+      "pdf_path": "New Invoices/COU - PW - IN# 1395.pdf",
+      "correct_data": {
+        "invoice_number": "1395",
+        "date": "4/30/25",
+        "amount": "$1,286.00",
+        "vendor": "Prevailing Wisdom"
+      },
+      "notes": "Please verify and correct the data above"
+    }
+  ],
+  "Maas Energy Works": [
+    {
+      "pdf_path": "New Invoices/CHD - MEW - INV# 6155.pdf",
+      "correct_data": {
+        "invoice_number": "6155",
+        "date": "12/23/24",
+        "amount": "$125,000.00",
+        "vendor": "INTERCO-Maas Energy Works"
+      },
+      "notes": "Please verify and correct the data above"
+    },
+    {
+      "pdf_path": "New Invoices/DDJ - MEW - INV# 6109.pdf",
+      "correct_data": {
+        "invoice_number": "6109",
+        "date": "12/2/24",
+        "amount": "$35,000.00",
+        "vendor": "INTERCO-Maas Energy Works"
+      },
+      "notes": "Please verify and correct the data above"
+    },
+    {
+      "pdf_path": "New Invoices/DDJ - MEW - INV# 6044.pdf",
+      "correct_data": {
+        "invoice_number": "6044",
+        "date": "11/1/24",
+        "amount": "$35,000.00",
+        "vendor": "INTERCO-Maas Energy Works"
+      },
+      "notes": "Please verify and correct the data above"
+    }
+  ],
+  "Fred Melo Dairy GP": [
+    {
+      "pdf_path": "New Invoices/MEL - Melo Dairy - IN# 193.pdf",
+      "correct_data": {
+        "invoice_number": "193",
+        "date": "4/29/25",
+        "amount": "$6,000.00",
+        "vendor": "Fred Melo Dairy GP"
+      },
+      "notes": "Please verify and correct the data above"
+    }
+  ],
+  "De Leo Welding": [
+    {
+      "pdf_path": "New Invoices/JDS - Prevailing Wisdom - IN# 1340.pdf",
+      "correct_data": {
+        "invoice_number": "1340",
+        "date": "3/31/25",
+        "amount": "$414.00",
+        "vendor": "Prevailing Wisdom"
+      },
+      "notes": "Please verify and correct the data above"
+    }
+  ]
+}

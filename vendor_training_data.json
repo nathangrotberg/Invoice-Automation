@@ -1,0 +1,2398 @@
+{
+  "3Machado Dairy Biogas": {
+    "structures": [
+      {
+        "total_lines": 22,
+        "non_empty_lines": 22,
+        "line_patterns": [
+          {
+            "line_number": 0,
+            "content": "M-Mig Construction, Inc.-Lic No. 870007 Invoice",
+            "length": 47,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 6
+          },
+          {
+            "line_number": 1,
+            "content": "291 Business Park Way",
+            "length": 21,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 2,
+            "content": "Atwater, CA 95301 Date Invoice #",
+            "length": 32,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 6
+          },
+          {
+            "line_number": 3,
+            "content": "4/24/2025 6017",
+            "length": 14,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 4,
+            "content": "Bill To",
+            "length": 7,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 5,
+            "content": "3Machado Dairy Biogas, LLC",
+            "length": 26,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 6,
+            "content": "Attn: Maas Energy Works Inc.",
+            "length": 28,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 7,
+            "content": "1730 South St",
+            "length": 13,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 8,
+            "content": "Redding, Ca 96001",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 9,
+            "content": "P.O. No. Terms Due Date",
+            "length": 23,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 10,
+            "content": "3MD.114.03.101 Net 30 5/24/2025",
+            "length": 31,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 11,
+            "content": "Item Quantity Description Rate Serviced Amount",
+            "length": 46,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 12,
+            "content": "3M Dairy Digester (24-16):",
+            "length": 26,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 13,
+            "content": "PO# 3MD.114.03.101",
+            "length": 18,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 2
+          },
+          {
+            "line_number": 14,
+            "content": "Labor 1 Demobilization 3,500.00 3,500.00",
+            "length": 40,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 15,
+            "content": "labor/materials 1 Pit Bollards 3,300.00 3,300.00",
+            "length": 48,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 16,
+            "content": "labor/materials 1 BIPS bollards 500.00 500.00",
+            "length": 45,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 17,
+            "content": "Labor 7,300 10% retention -0.10 -730.00",
+            "length": 39,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 18,
+            "content": "Total",
+            "length": 5,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 19,
+            "content": "$6,570.00",
+            "length": 9,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 20,
+            "content": "Phone # Fax # Web Site Payments/Credits $0.00",
+            "length": 45,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": true,
+            "word_count": 8
+          },
+          {
+            "line_number": 21,
+            "content": "2097249488 (209) 384-9203 www.mmigconstruction.com Balance Due $6,570.00",
+            "length": 72,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 7
+          }
+        ],
+        "field_locations": {
+          "invoice_header": 2,
+          "date_header": 9,
+          "customer_header": 4,
+          "total_header": 18
+        },
+        "date_patterns": [],
+        "amount_patterns": [],
+        "invoice_patterns": []
+      }
+    ],
+    "field_patterns": {
+      "invoice_number": [
+        {
+          "line_number": 3,
+          "line_content": "4/24/2025 6017",
+          "context_before": [
+            "291 Business Park Way",
+            "Atwater, CA 95301 Date Invoice #"
+          ],
+          "context_after": [
+            "Bill To",
+            "3Machado Dairy Biogas, LLC"
+          ],
+          "position_in_line": 10,
+          "regex_pattern": "4/24/2025\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "date": [],
+      "amount": [
+        {
+          "line_number": 19,
+          "line_content": "$6,570.00",
+          "context_before": [
+            "Labor 7,300 10% retention -0.10 -730.00",
+            "Total"
+          ],
+          "context_after": [
+            "Phone # Fax # Web Site Payments/Credits $0.00",
+            "2097249488 (209) 384-9203 www.mmigconstruction.com Balance Due $6,570.00"
+          ],
+          "position_in_line": 0,
+          "regex_pattern": "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        },
+        {
+          "line_number": 21,
+          "line_content": "2097249488 (209) 384-9203 www.mmigconstruction.com Balance Due $6,570.00",
+          "context_before": [
+            "$6,570.00",
+            "Phone # Fax # Web Site Payments/Credits $0.00"
+          ],
+          "context_after": [],
+          "position_in_line": 63,
+          "regex_pattern": "2097249488\\ \\(209\\)\\ 384\\-9203\\ www\\.mmigconstruction\\.com\\ Balance\\ Due\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "vendor": [
+        {
+          "line_number": 0,
+          "line_content": "M-Mig Construction, Inc.-Lic No. 870007 Invoice",
+          "context_before": [],
+          "context_after": [
+            "291 Business Park Way",
+            "Atwater, CA 95301 Date Invoice #"
+          ],
+          "position_in_line": 0,
+          "regex_pattern": "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)\\.\\-Lic\\ No\\.\\ 870007\\ Invoice"
+        }
+      ]
+    },
+    "extraction_rules": {
+      "invoice_number": {
+        "preferred_line_range": [
+          3,
+          3
+        ],
+        "average_line": 3.0,
+        "regex_patterns": [
+          "4/24/2025\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      },
+      "amount": {
+        "preferred_line_range": [
+          19,
+          21
+        ],
+        "average_line": 20.0,
+        "regex_patterns": [
+          "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)",
+          "2097249488\\ \\(209\\)\\ 384\\-9203\\ www\\.mmigconstruction\\.com\\ Balance\\ Due\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 2.0
+      },
+      "vendor": {
+        "preferred_line_range": [
+          0,
+          0
+        ],
+        "average_line": 0.0,
+        "regex_patterns": [
+          "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)\\.\\-Lic\\ No\\.\\ 870007\\ Invoice"
+        ],
+        "confidence": 1.0
+      }
+    },
+    "confidence_scores": {},
+    "training_count": 1
+  },
+  "Couco Creek Dairy Biogas": {
+    "structures": [
+      {
+        "total_lines": 37,
+        "non_empty_lines": 37,
+        "line_patterns": [
+          {
+            "line_number": 0,
+            "content": "Prevailing Wisdom, LLC",
+            "length": 22,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 1,
+            "content": "520 S 850 E, Suite B7",
+            "length": 21,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 2,
+            "content": "Lehi, UT 84043 US",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 3,
+            "content": "+19092064401",
+            "length": 12,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 4,
+            "content": "admin@prevailingwisdom.com",
+            "length": 26,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 5,
+            "content": "www.prevailingwisdom.com",
+            "length": 24,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 6,
+            "content": "INVOICE",
+            "length": 7,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 1
+          },
+          {
+            "line_number": 7,
+            "content": "BILL TO INVOICE 1395",
+            "length": 20,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 4
+          },
+          {
+            "line_number": 8,
+            "content": "Couco Creek Dairy Biogas LLC DATE 04/30/2025",
+            "length": 44,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 7
+          },
+          {
+            "line_number": 9,
+            "content": "TERMS Due on receipt",
+            "length": 20,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 10,
+            "content": "DUE DATE 04/30/2025",
+            "length": 19,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 11,
+            "content": "DATE SERVICE DESCRIPTION QTY RATE AMOUNT",
+            "length": 40,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 12,
+            "content": "Project: Couco Creek Dairy Digester",
+            "length": 35,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 13,
+            "content": "and Treatment Plant - PO",
+            "length": 24,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 14,
+            "content": "COU.192.01.002",
+            "length": 14,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 15,
+            "content": "Subcontractor Certified Performing MMIG CPR 1-6 28 18.00 504.00",
+            "length": 63,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 9
+          },
+          {
+            "line_number": 16,
+            "content": "Payroll Report Completed on: Apr 02 2025",
+            "length": 40,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 7
+          },
+          {
+            "line_number": 17,
+            "content": "Subcontractor RFI Completed on: Apr 11 2025 1 40.00 40.00",
+            "length": 57,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 18,
+            "content": "Subcontractor Certified Performing Performance Grading CPR 6 18.00 108.00",
+            "length": 73,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 9
+          },
+          {
+            "line_number": 19,
+            "content": "Payroll Report 78-79",
+            "length": 20,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 20,
+            "content": "Completed on: Apr 14 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 21,
+            "content": "Subcontractor Certified Performing Performance Grading CPR 3 18.00 54.00",
+            "length": 72,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 9
+          },
+          {
+            "line_number": 22,
+            "content": "Payroll Report 66",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 23,
+            "content": "Completed on: Apr 16 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 24,
+            "content": "Subcontractor Certified Non Performing Performance Grading 23 10.00 230.00",
+            "length": 74,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 9
+          },
+          {
+            "line_number": 25,
+            "content": "Payroll Report CPR 54-65, 67-77",
+            "length": 31,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 26,
+            "content": "Completed on: Apr 16 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 27,
+            "content": "Subcontractor Certified Non Performing MMIG CPR 7-20 3 10.00 30.00",
+            "length": 66,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 28,
+            "content": "Payroll Report Completed on: Apr 16 2025",
+            "length": 40,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 7
+          },
+          {
+            "line_number": 29,
+            "content": "Subcontractor RFI Chipponeri, Foster Pumps, 3 40.00 120.00",
+            "length": 58,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 30,
+            "content": "GooseWorks",
+            "length": 10,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 31,
+            "content": "Completed on: Apr 17 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 32,
+            "content": "Subcontractor Start Up Fosters Pumps 1 200.00 200.00",
+            "length": 52,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 33,
+            "content": "Completed on: Apr 28 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 34,
+            "content": "BALANCE DUE",
+            "length": 11,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 35,
+            "content": "$1,286.00",
+            "length": 9,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 36,
+            "content": "Page 1 of 1",
+            "length": 11,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          }
+        ],
+        "field_locations": {
+          "customer_header": 7,
+          "date_header": 11
+        },
+        "date_patterns": [],
+        "amount_patterns": [],
+        "invoice_patterns": []
+      }
+    ],
+    "field_patterns": {
+      "invoice_number": [
+        {
+          "line_number": 7,
+          "line_content": "BILL TO INVOICE 1395",
+          "context_before": [
+            "www.prevailingwisdom.com",
+            "INVOICE"
+          ],
+          "context_after": [
+            "Couco Creek Dairy Biogas LLC DATE 04/30/2025",
+            "TERMS Due on receipt"
+          ],
+          "position_in_line": 16,
+          "regex_pattern": "BILL\\ TO\\ INVOICE\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "date": [],
+      "amount": [
+        {
+          "line_number": 35,
+          "line_content": "$1,286.00",
+          "context_before": [
+            "Completed on: Apr 28 2025",
+            "BALANCE DUE"
+          ],
+          "context_after": [
+            "Page 1 of 1"
+          ],
+          "position_in_line": 0,
+          "regex_pattern": "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "vendor": [
+        {
+          "line_number": 0,
+          "line_content": "Prevailing Wisdom, LLC",
+          "context_before": [],
+          "context_after": [
+            "520 S 850 E, Suite B7",
+            "Lehi, UT 84043 US"
+          ],
+          "position_in_line": 0,
+          "regex_pattern": "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\),\\ LLC"
+        }
+      ]
+    },
+    "extraction_rules": {
+      "invoice_number": {
+        "preferred_line_range": [
+          7,
+          7
+        ],
+        "average_line": 7.0,
+        "regex_patterns": [
+          "BILL\\ TO\\ INVOICE\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      },
+      "amount": {
+        "preferred_line_range": [
+          35,
+          35
+        ],
+        "average_line": 35.0,
+        "regex_patterns": [
+          "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      },
+      "vendor": {
+        "preferred_line_range": [
+          0,
+          0
+        ],
+        "average_line": 0.0,
+        "regex_patterns": [
+          "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\),\\ LLC"
+        ],
+        "confidence": 1.0
+      }
+    },
+    "confidence_scores": {},
+    "training_count": 1
+  },
+  "Maas Energy Works": {
+    "structures": [
+      {
+        "total_lines": 30,
+        "non_empty_lines": 30,
+        "line_patterns": [
+          {
+            "line_number": 0,
+            "content": "Invoice",
+            "length": 7,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 1
+          },
+          {
+            "line_number": 1,
+            "content": "Invoice #: 6155",
+            "length": 15,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 3
+          },
+          {
+            "line_number": 2,
+            "content": "Invoice Date: 12/23/2024",
+            "length": 24,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 3
+          },
+          {
+            "line_number": 3,
+            "content": "Due Date: 12/23/2024",
+            "length": 20,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 4,
+            "content": "Bill To:",
+            "length": 8,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 5,
+            "content": "CDF Howard Dairy - CHD",
+            "length": 22,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 6,
+            "content": "1730 South Street",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 7,
+            "content": "Redding, CA 96001",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 8,
+            "content": "PO# CHD.188.01.101",
+            "length": 18,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 2
+          },
+          {
+            "line_number": 9,
+            "content": "Date Description Hours/Qty Rate Amount",
+            "length": 38,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 10,
+            "content": "Pre-Development Services - Includes Utility 1 125,000.00 125,000.00",
+            "length": 67,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 11,
+            "content": "Interconnection Application and Other pre-development",
+            "length": 53,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 12,
+            "content": "tasks to assist with Air Permit and CEQA",
+            "length": 40,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 13,
+            "content": "Grant Writing and Management Services - Includes all 0 0.00 0.00",
+            "length": 64,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 11
+          },
+          {
+            "line_number": 14,
+            "content": "competitive and non-competitive grant writing services",
+            "length": 54,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 15,
+            "content": "and complying with all awarded grant program",
+            "length": 44,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 7
+          },
+          {
+            "line_number": 16,
+            "content": "requirements, progress reporting, and program invoicing",
+            "length": 55,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 6
+          },
+          {
+            "line_number": 17,
+            "content": "Development Services - Includes Design, Air Permit, 0 275,000.00 0.00",
+            "length": 69,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 18,
+            "content": "Water Permit, Utility Coordination, and Non-Competitive",
+            "length": 55,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 19,
+            "content": "Grants",
+            "length": 6,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 20,
+            "content": "Procurement & Construction - Includes Final Design, 0 350,000.00 0.00",
+            "length": 69,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 21,
+            "content": "Building Permit, Procurement Assistance, Construction",
+            "length": 53,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 22,
+            "content": "Coordination, and Project Commissioning",
+            "length": 39,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 23,
+            "content": "Project:",
+            "length": 8,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 24,
+            "content": "Please remit payment to:",
+            "length": 24,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 25,
+            "content": "Total $125,000.00",
+            "length": 17,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 26,
+            "content": "Maas Energy Works, Inc.",
+            "length": 23,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 27,
+            "content": "1730 South Street Payments/Credits $0.00",
+            "length": 40,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 28,
+            "content": "Redding, CA 96001",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 29,
+            "content": "Balance Due $125,000.00",
+            "length": 23,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 3
+          }
+        ],
+        "field_locations": {
+          "invoice_header": 1,
+          "date_header": 9,
+          "customer_header": 4,
+          "total_header": 25
+        },
+        "date_patterns": [],
+        "amount_patterns": [],
+        "invoice_patterns": []
+      },
+      {
+        "total_lines": 28,
+        "non_empty_lines": 28,
+        "line_patterns": [
+          {
+            "line_number": 0,
+            "content": "Invoice",
+            "length": 7,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 1
+          },
+          {
+            "line_number": 1,
+            "content": "Invoice #: 6109",
+            "length": 15,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 3
+          },
+          {
+            "line_number": 2,
+            "content": "Invoice Date: 12/2/2024",
+            "length": 23,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 3
+          },
+          {
+            "line_number": 3,
+            "content": "Due Date: 1/1/2025",
+            "length": 18,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 4,
+            "content": "Bill To:",
+            "length": 8,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 5,
+            "content": "Double DJ Dairy",
+            "length": 15,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 6,
+            "content": "1730 South Street",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 7,
+            "content": "Redding, Ca 96001",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 8,
+            "content": "DDJ.259.01.101",
+            "length": 14,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 9,
+            "content": "Date Description Hours/Qty Rate Amount",
+            "length": 38,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 10,
+            "content": "Pre-Development Services - Includes Utility 0 0.00 0.00",
+            "length": 55,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 11,
+            "content": "Interconnection Application and Other pre-development",
+            "length": 53,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 12,
+            "content": "tasks to assist with Air Permit and CEQA - Previously",
+            "length": 53,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 13,
+            "content": "Invoiced",
+            "length": 8,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 1
+          },
+          {
+            "line_number": 14,
+            "content": "Development Services - Includes Design, Air Permit, 0.2 175,000.00 35,000.00",
+            "length": 76,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 15,
+            "content": "Water Permit, Utility Coordination, and Non-Competitive",
+            "length": 55,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 16,
+            "content": "Grants",
+            "length": 6,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 17,
+            "content": "Procurement & Construction - Includes Final Design, 0 200,000.00 0.00",
+            "length": 69,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 18,
+            "content": "Building Permit, Procurement Assistance, Construction",
+            "length": 53,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 19,
+            "content": "Coordination, and Project Commissioning",
+            "length": 39,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 20,
+            "content": "Tipton, CA - Partial Ag Exemption 2.75% 0.00",
+            "length": 44,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 21,
+            "content": "Project:",
+            "length": 8,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 22,
+            "content": "Please remit payment to:",
+            "length": 24,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 23,
+            "content": "Total $35,000.00",
+            "length": 16,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 24,
+            "content": "Maas Energy Works, Inc.",
+            "length": 23,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 25,
+            "content": "1730 South Street Payments/Credits $0.00",
+            "length": 40,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 26,
+            "content": "Redding, CA 96001",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 27,
+            "content": "Balance Due $35,000.00",
+            "length": 22,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 3
+          }
+        ],
+        "field_locations": {
+          "invoice_header": 1,
+          "date_header": 9,
+          "customer_header": 4,
+          "total_header": 23
+        },
+        "date_patterns": [],
+        "amount_patterns": [],
+        "invoice_patterns": []
+      },
+      {
+        "total_lines": 28,
+        "non_empty_lines": 28,
+        "line_patterns": [
+          {
+            "line_number": 0,
+            "content": "Invoice",
+            "length": 7,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 1
+          },
+          {
+            "line_number": 1,
+            "content": "Invoice #: 6044",
+            "length": 15,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 3
+          },
+          {
+            "line_number": 2,
+            "content": "Invoice Date: 11/1/2024",
+            "length": 23,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 3
+          },
+          {
+            "line_number": 3,
+            "content": "Due Date: 12/1/2024",
+            "length": 19,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 4,
+            "content": "Bill To:",
+            "length": 8,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 5,
+            "content": "Double DJ Dairy",
+            "length": 15,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 6,
+            "content": "1730 South Street",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 7,
+            "content": "Redding, Ca 96001",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 8,
+            "content": "DDJ.259.01.101",
+            "length": 14,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 9,
+            "content": "Date Description Hours/Qty Rate Amount",
+            "length": 38,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 10,
+            "content": "Pre-Development Services - Includes Utility 0 0.00 0.00",
+            "length": 55,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 11,
+            "content": "Interconnection Application and Other pre-development",
+            "length": 53,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 12,
+            "content": "tasks to assist with Air Permit and CEQA - Previously",
+            "length": 53,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 13,
+            "content": "Invoiced",
+            "length": 8,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 1
+          },
+          {
+            "line_number": 14,
+            "content": "Development Services - Includes Design, Air Permit, 0.2 175,000.00 35,000.00",
+            "length": 76,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 15,
+            "content": "Water Permit, Utility Coordination, and Non-Competitive",
+            "length": 55,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 16,
+            "content": "Grants",
+            "length": 6,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 17,
+            "content": "Procurement & Construction - Includes Final Design, 0 200,000.00 0.00",
+            "length": 69,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 18,
+            "content": "Building Permit, Procurement Assistance, Construction",
+            "length": 53,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 19,
+            "content": "Coordination, and Project Commissioning",
+            "length": 39,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 20,
+            "content": "Tipton, CA - Partial Ag Exemption 2.75% 0.00",
+            "length": 44,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 21,
+            "content": "Project:",
+            "length": 8,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 22,
+            "content": "Please remit payment to:",
+            "length": 24,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 23,
+            "content": "Total $35,000.00",
+            "length": 16,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 24,
+            "content": "Maas Energy Works, Inc.",
+            "length": 23,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 25,
+            "content": "1730 South Street Payments/Credits $0.00",
+            "length": 40,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 26,
+            "content": "Redding, CA 96001",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 27,
+            "content": "Balance Due $35,000.00",
+            "length": 22,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 3
+          }
+        ],
+        "field_locations": {
+          "invoice_header": 1,
+          "date_header": 9,
+          "customer_header": 4,
+          "total_header": 23
+        },
+        "date_patterns": [],
+        "amount_patterns": [],
+        "invoice_patterns": []
+      }
+    ],
+    "field_patterns": {
+      "invoice_number": [
+        {
+          "line_number": 1,
+          "line_content": "Invoice #: 6155",
+          "context_before": [
+            "Invoice"
+          ],
+          "context_after": [
+            "Invoice Date: 12/23/2024",
+            "Due Date: 12/23/2024"
+          ],
+          "position_in_line": 11,
+          "regex_pattern": "Invoice\\ \\#:\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        },
+        {
+          "line_number": 1,
+          "line_content": "Invoice #: 6109",
+          "context_before": [
+            "Invoice"
+          ],
+          "context_after": [
+            "Invoice Date: 12/2/2024",
+            "Due Date: 1/1/2025"
+          ],
+          "position_in_line": 11,
+          "regex_pattern": "Invoice\\ \\#:\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        },
+        {
+          "line_number": 1,
+          "line_content": "Invoice #: 6044",
+          "context_before": [
+            "Invoice"
+          ],
+          "context_after": [
+            "Invoice Date: 11/1/2024",
+            "Due Date: 12/1/2024"
+          ],
+          "position_in_line": 11,
+          "regex_pattern": "Invoice\\ \\#:\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "date": [],
+      "amount": [
+        {
+          "line_number": 25,
+          "line_content": "Total $125,000.00",
+          "context_before": [
+            "Project:",
+            "Please remit payment to:"
+          ],
+          "context_after": [
+            "Maas Energy Works, Inc.",
+            "1730 South Street Payments/Credits $0.00"
+          ],
+          "position_in_line": 6,
+          "regex_pattern": "Total\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        },
+        {
+          "line_number": 29,
+          "line_content": "Balance Due $125,000.00",
+          "context_before": [
+            "1730 South Street Payments/Credits $0.00",
+            "Redding, CA 96001"
+          ],
+          "context_after": [],
+          "position_in_line": 12,
+          "regex_pattern": "Balance\\ Due\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        },
+        {
+          "line_number": 23,
+          "line_content": "Total $35,000.00",
+          "context_before": [
+            "Project:",
+            "Please remit payment to:"
+          ],
+          "context_after": [
+            "Maas Energy Works, Inc.",
+            "1730 South Street Payments/Credits $0.00"
+          ],
+          "position_in_line": 6,
+          "regex_pattern": "Total\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        },
+        {
+          "line_number": 27,
+          "line_content": "Balance Due $35,000.00",
+          "context_before": [
+            "1730 South Street Payments/Credits $0.00",
+            "Redding, CA 96001"
+          ],
+          "context_after": [],
+          "position_in_line": 12,
+          "regex_pattern": "Balance\\ Due\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        },
+        {
+          "line_number": 23,
+          "line_content": "Total $35,000.00",
+          "context_before": [
+            "Project:",
+            "Please remit payment to:"
+          ],
+          "context_after": [
+            "Maas Energy Works, Inc.",
+            "1730 South Street Payments/Credits $0.00"
+          ],
+          "position_in_line": 6,
+          "regex_pattern": "Total\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        },
+        {
+          "line_number": 27,
+          "line_content": "Balance Due $35,000.00",
+          "context_before": [
+            "1730 South Street Payments/Credits $0.00",
+            "Redding, CA 96001"
+          ],
+          "context_after": [],
+          "position_in_line": 12,
+          "regex_pattern": "Balance\\ Due\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "vendor": []
+    },
+    "extraction_rules": {
+      "invoice_number": {
+        "preferred_line_range": [
+          1,
+          1
+        ],
+        "average_line": 1.0,
+        "regex_patterns": [
+          "Invoice\\ \\#:\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      },
+      "amount": {
+        "preferred_line_range": [
+          23,
+          29
+        ],
+        "average_line": 25.666666666666668,
+        "regex_patterns": [
+          "Balance\\ Due\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)",
+          "Total\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 2.0
+      }
+    },
+    "confidence_scores": {},
+    "training_count": 3
+  },
+  "Fred Melo Dairy GP": {
+    "structures": [
+      {
+        "total_lines": 19,
+        "non_empty_lines": 19,
+        "line_patterns": [
+          {
+            "line_number": 0,
+            "content": "Invoice",
+            "length": 7,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 1
+          },
+          {
+            "line_number": 1,
+            "content": "Fred Melo Dairy, GP",
+            "length": 19,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 2,
+            "content": "6153 Shelby St.",
+            "length": 15,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 3,
+            "content": "Date Invoice #",
+            "length": 14,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 3
+          },
+          {
+            "line_number": 4,
+            "content": "Atwater, CA 95301",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 5,
+            "content": "4/29/2025 193",
+            "length": 13,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 6,
+            "content": "Bill To Ship To",
+            "length": 15,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 7,
+            "content": "Melo Dairy Biogas LLC",
+            "length": 21,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 8,
+            "content": "P.O. Number Terms Rep Ship Via F.O.B. Project",
+            "length": 45,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 8
+          },
+          {
+            "line_number": 9,
+            "content": "Due on receipt 4/29/2025",
+            "length": 24,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 10,
+            "content": "Quantity Item Code Description Price Each Amount",
+            "length": 48,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 7
+          },
+          {
+            "line_number": 11,
+            "content": "1 Miscellaneous Manure cleanup from separator pump shutting off for unknown 3,000.00 3,000.00",
+            "length": 93,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 13
+          },
+          {
+            "line_number": 12,
+            "content": "reason. Manure got backed up and made large mess on feed",
+            "length": 56,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 11
+          },
+          {
+            "line_number": 13,
+            "content": "pad. 4/29/25",
+            "length": 12,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 14,
+            "content": "1 Miscellaneous Concrete repair due to the corrosion of concrete from manure 3,000.00 3,000.00",
+            "length": 94,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 14
+          },
+          {
+            "line_number": 15,
+            "content": "being constantly backed up onto concrete.",
+            "length": 41,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 16,
+            "content": "Total $6,000.00",
+            "length": 15,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 17,
+            "content": "Phone # E-mail",
+            "length": 14,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 3
+          },
+          {
+            "line_number": 18,
+            "content": "209.658.1690 aidanmelo@gmail.com",
+            "length": 32,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          }
+        ],
+        "field_locations": {
+          "invoice_header": 3,
+          "date_header": 3,
+          "customer_header": 6,
+          "total_header": 16
+        },
+        "date_patterns": [],
+        "amount_patterns": [],
+        "invoice_patterns": []
+      }
+    ],
+    "field_patterns": {
+      "invoice_number": [
+        {
+          "line_number": 5,
+          "line_content": "4/29/2025 193",
+          "context_before": [
+            "Date Invoice #",
+            "Atwater, CA 95301"
+          ],
+          "context_after": [
+            "Bill To Ship To",
+            "Melo Dairy Biogas LLC"
+          ],
+          "position_in_line": 10,
+          "regex_pattern": "4/29/2025\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "date": [
+        {
+          "line_number": 13,
+          "line_content": "pad. 4/29/25",
+          "context_before": [
+            "1 Miscellaneous Manure cleanup from separator pump shutting off for unknown 3,000.00 3,000.00",
+            "reason. Manure got backed up and made large mess on feed"
+          ],
+          "context_after": [
+            "1 Miscellaneous Concrete repair due to the corrosion of concrete from manure 3,000.00 3,000.00",
+            "being constantly backed up onto concrete."
+          ],
+          "position_in_line": 5,
+          "regex_pattern": "pad\\.\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "amount": [
+        {
+          "line_number": 16,
+          "line_content": "Total $6,000.00",
+          "context_before": [
+            "1 Miscellaneous Concrete repair due to the corrosion of concrete from manure 3,000.00 3,000.00",
+            "being constantly backed up onto concrete."
+          ],
+          "context_after": [
+            "Phone # E-mail",
+            "209.658.1690 aidanmelo@gmail.com"
+          ],
+          "position_in_line": 6,
+          "regex_pattern": "Total\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "vendor": []
+    },
+    "extraction_rules": {
+      "invoice_number": {
+        "preferred_line_range": [
+          5,
+          5
+        ],
+        "average_line": 5.0,
+        "regex_patterns": [
+          "4/29/2025\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      },
+      "date": {
+        "preferred_line_range": [
+          13,
+          13
+        ],
+        "average_line": 13.0,
+        "regex_patterns": [
+          "pad\\.\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      },
+      "amount": {
+        "preferred_line_range": [
+          16,
+          16
+        ],
+        "average_line": 16.0,
+        "regex_patterns": [
+          "Total\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      }
+    },
+    "confidence_scores": {},
+    "training_count": 1
+  },
+  "De Leo Welding": {
+    "structures": [
+      {
+        "total_lines": 33,
+        "non_empty_lines": 33,
+        "line_patterns": [
+          {
+            "line_number": 0,
+            "content": "Prevailing Wisdom, LLC",
+            "length": 22,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 1,
+            "content": "520 S 850 E, Suite B7",
+            "length": 21,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 2,
+            "content": "Lehi, UT 84043 US",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 3,
+            "content": "+19092064401",
+            "length": 12,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 4,
+            "content": "admin@prevailingwisdom.com",
+            "length": 26,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 5,
+            "content": "www.prevailingwisdom.com",
+            "length": 24,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 6,
+            "content": "INVOICE",
+            "length": 7,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 1
+          },
+          {
+            "line_number": 7,
+            "content": "BILL TO INVOICE 1340",
+            "length": 20,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": true,
+            "word_count": 4
+          },
+          {
+            "line_number": 8,
+            "content": "JDS Dairy Biogas LLC DATE 03/31/2025",
+            "length": 36,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 9,
+            "content": "TERMS Due on receipt",
+            "length": 20,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 10,
+            "content": "DUE DATE 03/31/2025",
+            "length": 19,
+            "has_date": true,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 11,
+            "content": "DATE SERVICE DESCRIPTION QTY RATE AMOUNT",
+            "length": 40,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 12,
+            "content": "Project: JDS Dairy Biogas LLC P.O.",
+            "length": 34,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 6
+          },
+          {
+            "line_number": 13,
+            "content": "JDS.162.01.001",
+            "length": 14,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 14,
+            "content": "Subcontractor Certified Non Performing Goose Works SNPs 7 10.00 70.00",
+            "length": 69,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 15,
+            "content": "Payroll Report Completed on: Mar 03 2025",
+            "length": 40,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 7
+          },
+          {
+            "line_number": 16,
+            "content": "Subcontractor Certified Performing Doug De Leo Welding 2 18.00 36.00",
+            "length": 68,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 17,
+            "content": "Payroll Report Week 1",
+            "length": 21,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 18,
+            "content": "Completed on: Mar 04 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 19,
+            "content": "Subcontractor Certified Performing MD Concrete Weeks 1, 14 3 18.00 54.00",
+            "length": 72,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 11
+          },
+          {
+            "line_number": 20,
+            "content": "Payroll Report Completed on: Mar 07 2025",
+            "length": 40,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 7
+          },
+          {
+            "line_number": 21,
+            "content": "Subcontractor Certified Non Performing MD Concrete Weeks 12 10.00 120.00",
+            "length": 72,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 10
+          },
+          {
+            "line_number": 22,
+            "content": "Payroll Report 2-13",
+            "length": 19,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 23,
+            "content": "Completed on: Mar 07 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 24,
+            "content": "Subcontractor Certified Non Performing Performance Grading 8 10.00 80.00",
+            "length": 72,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 9
+          },
+          {
+            "line_number": 25,
+            "content": "Payroll Report Weeks 78-85",
+            "length": 26,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          },
+          {
+            "line_number": 26,
+            "content": "Completed on: Mar 13 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 27,
+            "content": "Subcontractor Certified Performing Performance Grading 88- 3 18.00 54.00",
+            "length": 72,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 9
+          },
+          {
+            "line_number": 28,
+            "content": "Payroll Report 89",
+            "length": 17,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 3
+          },
+          {
+            "line_number": 29,
+            "content": "Completed on: Mar 31 2025",
+            "length": 25,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 5
+          },
+          {
+            "line_number": 30,
+            "content": "BALANCE DUE",
+            "length": 11,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 2
+          },
+          {
+            "line_number": 31,
+            "content": "$414.00",
+            "length": 7,
+            "has_date": false,
+            "has_amount": true,
+            "has_invoice_num": false,
+            "word_count": 1
+          },
+          {
+            "line_number": 32,
+            "content": "Page 1 of 1",
+            "length": 11,
+            "has_date": false,
+            "has_amount": false,
+            "has_invoice_num": false,
+            "word_count": 4
+          }
+        ],
+        "field_locations": {
+          "customer_header": 7,
+          "date_header": 11
+        },
+        "date_patterns": [],
+        "amount_patterns": [],
+        "invoice_patterns": []
+      }
+    ],
+    "field_patterns": {
+      "invoice_number": [
+        {
+          "line_number": 7,
+          "line_content": "BILL TO INVOICE 1340",
+          "context_before": [
+            "www.prevailingwisdom.com",
+            "INVOICE"
+          ],
+          "context_after": [
+            "JDS Dairy Biogas LLC DATE 03/31/2025",
+            "TERMS Due on receipt"
+          ],
+          "position_in_line": 16,
+          "regex_pattern": "BILL\\ TO\\ INVOICE\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "date": [],
+      "amount": [
+        {
+          "line_number": 31,
+          "line_content": "$414.00",
+          "context_before": [
+            "Completed on: Mar 31 2025",
+            "BALANCE DUE"
+          ],
+          "context_after": [
+            "Page 1 of 1"
+          ],
+          "position_in_line": 0,
+          "regex_pattern": "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        }
+      ],
+      "vendor": [
+        {
+          "line_number": 0,
+          "line_content": "Prevailing Wisdom, LLC",
+          "context_before": [],
+          "context_after": [
+            "520 S 850 E, Suite B7",
+            "Lehi, UT 84043 US"
+          ],
+          "position_in_line": 0,
+          "regex_pattern": "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\),\\ LLC"
+        }
+      ]
+    },
+    "extraction_rules": {
+      "invoice_number": {
+        "preferred_line_range": [
+          7,
+          7
+        ],
+        "average_line": 7.0,
+        "regex_patterns": [
+          "BILL\\ TO\\ INVOICE\\ \\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      },
+      "amount": {
+        "preferred_line_range": [
+          31,
+          31
+        ],
+        "average_line": 31.0,
+        "regex_patterns": [
+          "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\)"
+        ],
+        "confidence": 1.0
+      },
+      "vendor": {
+        "preferred_line_range": [
+          0,
+          0
+        ],
+        "average_line": 0.0,
+        "regex_patterns": [
+          "\\(\\[A\\-Za\\-z0\\-9\\\\\\-/\\\\\\.\\\\\\$,\\\\s\\]\\+\\),\\ LLC"
+        ],
+        "confidence": 1.0
+      }
+    },
+    "confidence_scores": {},
+    "training_count": 1
+  }
+}
